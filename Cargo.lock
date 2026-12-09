@@ -2312,7 +2312,7 @@ dependencies = [
  "soroban-env-common 30.0.0",
  "soroban-wasmi",
  "static_assertions",
- "stellar-strkey 1.0.0",
+ "stellar-strkey 1.0.1",
  "wasmparser",
 ]
 
@@ -2378,7 +2378,7 @@ dependencies = [
  "sha2",
  "soroban-env-host 29.0.2",
  "soroban-env-host 30.0.0",
- "stellar-strkey 1.0.0",
+ "stellar-strkey 1.0.1",
  "stellar-xdr 30.0.0",
  "tempfile",
  "thiserror",
@@ -2441,9 +2441,9 @@ dependencies = [
 
 [[package]]
 name = "stellar-strkey"
-version = "1.0.0"
+version = "1.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5038ed2bf4e11842210d118f65791d8ca4747622daddd222338b3d06b6051bc1"
+checksum = "88954acefa65d1b274528e3d5384917ec6c862b3d4d20c9929272e7119117aa9"
 dependencies = [
  "crate-git-revision 0.0.9",
  "data-encoding",
@@ -2478,7 +2478,7 @@ dependencies = [
  "ethnum",
  "hex",
  "sha2",
- "stellar-strkey 1.0.0",
+ "stellar-strkey 1.0.1",
 ]
 
 [[package]]
